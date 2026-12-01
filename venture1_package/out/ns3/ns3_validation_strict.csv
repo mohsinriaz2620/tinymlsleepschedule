@@ -1,0 +1,4 @@
+device,window_s,awake_J,sched_J,ns3_saved_pct,expected_pct,python_replay_pct,asleep_pct,sleeps,skipped,delivered,delivered_awake
+somfy,12943,1942.2,1375.6,29.2,29.2,29.2,29.2,2653,3585,16671/16671,16671/16671
+echo,2656,398.5,376.5,5.5,5.5,5.6,5.5,124,0,997/997,997/997
+hue,11433,1715.5,1511.5,11.9,11.9,11.9,11.9,1407,654,3231/3231,3231/3231
